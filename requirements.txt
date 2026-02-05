@@ -1,0 +1,9 @@
+gymnasium
+torch
+numpy
+matplotlib
+seaborn
+pandas
+tqdm
+swig
+gymnasium[box2d]
